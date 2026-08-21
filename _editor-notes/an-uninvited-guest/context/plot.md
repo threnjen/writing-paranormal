@@ -1,53 +1,6 @@
-# Project Context — An Uninvited Guest
-
-Shared ghost rules live in `_editor-notes/project-context.md`. Read that first.
+# Plot — An Uninvited Guest
 
 ## The Record
-
-### Vault map
-
-| Path | Holds |
-|---|---|
-| `canon/an-uninvited-guest/characters/` | Six character sheets plus one characterization note |
-| `canon/an-uninvited-guest/plot/` | Full outline, synopsis, snowflake, beat files, timeline, callback list, scene list |
-| `canon/an-uninvited-guest/world/inspo-photos/` | Five reference images |
-| `canon/an-uninvited-guest/themes/` | Empty |
-| `drafts/an-uninvited-guest/` | Seven prose files, numbered by Scrivener order |
-| `drafts/an-uninvited-guest/_scrivener-template/` | Scrivener boilerplate, not manuscript |
-
-The numbered plot beat files are excerpts of `plot/55-full-outline.md`. `plot/snowflake.md` is
-the same outline and the same character sheets with the hero named James throughout.
-
-### Cast
-
-| Name | Role | Defined in |
-|---|---|---|
-| Lily | Heroine. Architect, b. 1986, story runs 2015 | `characters/lily.md`, `characters/90-lily-characterization-note.md` |
-| Thomas | Love interest. Ghost, b. 1918, d. 7 July 1944 at Caen | `characters/thomas.md` |
-| Daniel | Villain. Lily's ex, killed a girlfriend five years earlier | `characters/daniel.md` |
-| Nina / Nonnie | Lily's Great Aunt, b. 1924. "The Fool" | `characters/nina.md` |
-| Jen | Lily's best friend, a doula, married to Kenneth | `characters/jen.md`, `drafts/.../59-party-planning.md` |
-| Eric | Lily's Chicago partner, a lawyer | `characters/eric.md` |
-| Amy | Eric's other woman, formerly Lily's best friend | `characters/eric.md` |
-| Elaine | Lily's mother, b. 1970, lives in Florida | `characters/eric.md`, `characters/lily.md` |
-| Henry | Nina's husband, b. 1917, d. 2004 | `characters/nina.md` |
-| Karen | Daniel's girlfriend, disappeared | `plot/55-full-outline.md` |
-| Adam | Jen's friend, the date who never arrived | `drafts/.../62-after-the-party.md` |
-
-`characters/eric.md` holds three characters, and its Amy and Elaine sections are unfilled
-template. `characters/jen.md` has Role and Name reversed: "Role: Jen / Name: Sidekick."
-
-### Places
-
-| Place | Defined in |
-|---|---|
-| Nina's Craftsman estate, Pasadena, bought 1955, was Thomas's father's house | `characters/nina.md` |
-| The Gamble House, Pasadena — 1908, Greene and Greene | `plot/94-prologue-beats.md` |
-| Daniel's apartment — steel, mirrors, sterile, "directly opposite the warm craftsman" | `characters/daniel.md` |
-| Chicago — Lily's firm and Eric's apartment | `plot/54-synopsis.md` |
-
-The drafts call the estate "the Malone house" and "the Malone mansion"
-(`drafts/.../58-stained-glass-window.md`, `59-party-planning.md`).
 
 ### Threads
 
@@ -100,29 +53,12 @@ The drafts call the estate "the Malone house" and "the Malone mansion"
    `drafts/.../58-stained-glass-window.md`: "These past two months Lily had stopped going out."
    `drafts/.../59-party-planning.md`, days later: "every night for the past six months."
 
-### Open questions
-
-- "tone of sex TBD. Is he rough and dominant where Thomas is gentle and reverent, or is Daniel
-  gentle and grateful while Thomas is needful and assertive?" — `plot/55-full-outline.md`
-- "at this point he might aggressively try to sex her up, but I'm not sure I like the tone.
-  The fact that it is specifically against his character to be an aggressor is appealing" —
-  `plot/55-full-outline.md`
-- "Thomas needs to really emphasize what he loves about Lily so that she can reflect on it
-  later" — `drafts/.../70-thomas-scene-with-notes.md`
-- "Lily needs to express frustration either here or later with the fact that Thomas is dead
-  and can't be her boyfriend" — `drafts/.../77-thomas-frustration-scene.md`
-- "Increase 'cold' references in Confrontation" — `plot/91-cold-references-note.md`
-- "Lily (somehow) provides evidence to the police" — `plot/84-ending-caretaker.md`
-
-### Built from
-
-Every file under `canon/an-uninvited-guest/` and `drafts/an-uninvited-guest/`. 2026-08-20.
+A ninth contradiction crosses books and is recorded in `_editor-notes/context/plot.md`:
+Thomas arrives at a lit party, solid and seen by other guests, with no feeding established.
 
 ## The Reading
 
 > Agent restatement, not canon. Last written 2026-08-20. Correct anything wrong here.
-
-### Synopsis
 
 Lily is an architect in Chicago with a lawyer partner, Eric. On their second anniversary she
 dresses expecting a proposal and gets told instead that he has been sleeping with her best
@@ -167,38 +103,3 @@ Afterward Lily stays, keeps the house, and has a life at home with a man who can
 Written prose covers the party sequence and its immediate aftermath, plus two later scenes
 still carrying author notes at the top. The prologue, the Chicago chapters, and everything from
 Daniel's apartment onward exist as outline only.
-
-### Worldbuilding as understood
-
-Everything is anchored to the house. Thomas's father built it, Thomas grew up in it, Nina
-bought it in 1955 knowing that and never told her husband, and Lily grew up in it too, in Thomas's old
-bedroom, feeling watched. Thomas has been in it since 1944 and cannot go anywhere else, so
-every version of this family has passed through his one room and he has seen all of it. He
-guarded Nina through a marriage to another man without ever showing himself, because by the
-time she arrived she was already happy.
-
-Beyond the shared rules, this book adds possession, and possession costs. A ghost can push a
-living person out of their own body and drive it. The person wakes with a headache and a dread
-that does not lift, and Daniel — pushed out once — starts seeing the dead and comes apart. It
-works the other way too: Karen takes Lily and drives her, and being torn out again wounds Lily
-in a way that is not physical.
-
-Dying leaves you somewhere with the living still visible. In it Thomas is warm and full of
-color, which he is not on the other side. Demons come up through the floor for Daniel and drag
-him down. Karen, once he is gone, turns back into an ordinary woman and walks into a light. A light also opens for Thomas the moment he finishes something he has been carrying,
-and it can be refused.
-
-Thomas is cold. His hand burns with it when he takes hers, his fingers inside her are ice, and
-the summer around him is relentlessly, stickily hot.
-
-### Key scenes
-
-| Scene | File |
-|---|---|
-| Lemonade on the porch with Nonnie under the stained glass. Lily asks for the party. Nonnie has misplaced her photo albums. | `drafts/.../58-stained-glass-window.md` |
-| Lily texts Jen about having no date, studies herself in the mirror, and tells the dark she hopes it likes what it sees. | `drafts/.../59-party-planning.md` |
-| Folding origami napkins, Jen cancels, and Daniel's voicemail announces he is coming. | `drafts/.../60-phone-call-napkin.md` |
-| The party. Daniel corners her over the seating, the doorbell rings, and Thomas is on the step in a period suit with cold hands. | `drafts/.../61-the-party.md` |
-| After the party, into the night with Thomas beside her and Daniel unconscious. She asks what happens to him and falls asleep alone. | `drafts/.../62-after-the-party.md` |
-| Popcorn on the couch. She calls Thomas's name into the dark and asks what he is still doing here, and it ends with her throwing him out. | `drafts/.../70-thomas-scene-with-notes.md` |
-| After Daniel. "He was there. And he was warm." Thomas asks whether being treated like trash is what she wanted, and leaves. | `drafts/.../77-thomas-frustration-scene.md` |

@@ -1,32 +1,6 @@
-# Project Context — Ghost in the Machine
-
-Shared ghost rules live in `_editor-notes/project-context.md`. Read that first.
+# Plot — Ghost in the Machine
 
 ## The Record
-
-### Vault map
-
-| Path | Holds |
-|---|---|
-| `canon/ghost-in-the-machine/` | Exists but is empty. No outline, no character sheets, no notes |
-| `drafts/ghost-in-the-machine/ghost-in-the-machine.md` | Draft, 250-odd lines |
-| `drafts/ghost-in-the-machine/_versions/` | One superseded revision |
-
-This book has no canon on disk. Everything below is drawn from the draft itself.
-
-### Cast
-
-| Name | Role | Defined in |
-|---|---|---|
-| Kate | Heroine. Works an office job, wears a pencil skirt | draft, opening and day two |
-| Matthew, handle `ghostman33` | The ghost. Met her in a paranormal chat room | draft, opening |
-
-### Places
-
-| Place | Defined in |
-|---|---|
-| Kate's house — "a tiny, creaky 19th century Victorian," hot, with shutters and a ceiling fan | draft, opening |
-| An online paranormal forum with a live chatroom | draft, opening |
 
 ### Threads
 
@@ -49,20 +23,9 @@ This book has no canon on disk. Everything below is drawn from the draft itself.
 
 None found. There is no canon to check the draft against.
 
-### Open questions
-
-None recorded in the draft.
-
-### Built from
-
-`drafts/ghost-in-the-machine/ghost-in-the-machine.md` and an empty
-`canon/ghost-in-the-machine/`. 2026-08-20.
-
 ## The Reading
 
 > Agent restatement, not canon. Last written 2026-08-20. Correct anything wrong here.
-
-### Synopsis
 
 Kate has been convinced for months that her creaky little Victorian is haunted — things move —
 and the research took her onto ghost-hunting forums, where she started talking to a man calling
@@ -86,28 +49,3 @@ out where in the house they will do this once summer ends — the bathtub, the s
 of the oven — and asking him what it means that a dead man can finish at all.
 
 The draft runs continuously from the first chat to that second morning.
-
-### Worldbuilding as understood
-
-The ghost reaches her through a paranormal forum, and he is the ghost of the house she is on
-the forum about. He never leaves the building. When he offers to come over, he is already
-there.
-
-He is cold to the touch, strong enough to hold her wrists still, strong enough to hold her
-against a window for as long as it takes. He breathes when there is no reason to, which she
-reads as habit or as manners. He can come, and it is cold inside her, and it does not stop him
-from going again. The heat of the house is a constant, and he is the only cold thing in it,
-which is pleasant until her skin cools and it is not.
-
-Sunrise is a hard stop.
-
-### Key scenes
-
-| Scene | Location in file |
-|---|---|
-| The chat, the question, the panic, and the dead vibrator batteries | opening |
-| The second chat, "Should I come over right now?", and Kate deciding he is a stalker | night one, before bed |
-| Waking to him at the foot of the bed, the fight, and the reveal | night one |
-| The first night ending at sunrise | night one, close |
-| A useless day at work and an afternoon of waiting | day two |
-| The second night, against the bedroom window, and the questions after | night two |
