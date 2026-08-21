@@ -73,10 +73,8 @@ Three placeholder letters, one paragraph, no scenes. Nothing else exists.
 
 ### Worldbuilding as understood
 
-The premise turns on something the shared rules do not cover: this ghost gets to a woman
-through dreams, and can be invited into a living body so she can have him solid. The rules as
-written buy solidity with sexual release; this book buys it with a borrowed body and a willing
-third person. Whether both routes are open here is not written down.
+This ghost reaches a woman through dreams, and says he can inhabit another person so she can
+have him with a body.
 
 The ghost can be removed partway through, and the body carries on with the living man in it.
 What removes him is unwritten.

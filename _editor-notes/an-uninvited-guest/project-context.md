@@ -170,8 +170,8 @@ Daniel's apartment onward exist as outline only.
 
 ### Worldbuilding as understood
 
-Everything is anchored to the house. Thomas's father built it, Thomas grew up in it, Nina bought it in
-1955 knowing that and never told her husband, and Lily grew up in it too, in Thomas's old
+Everything is anchored to the house. Thomas's father built it, Thomas grew up in it, Nina
+bought it in 1955 knowing that and never told her husband, and Lily grew up in it too, in Thomas's old
 bedroom, feeling watched. Thomas has been in it since 1944 and cannot go anywhere else, so
 every version of this family has passed through his one room and he has seen all of it. He
 guarded Nina through a marriage to another man without ever showing himself, because by the
@@ -181,13 +181,11 @@ Beyond the shared rules, this book adds possession, and possession costs. A ghos
 living person out of their own body and drive it. The person wakes with a headache and a dread
 that does not lift, and Daniel — pushed out once — starts seeing the dead and comes apart. It
 works the other way too: Karen takes Lily and drives her, and being torn out again wounds Lily
-in a way that is not physical. What Thomas does to save Lily is the same act that destroys
-Daniel, and he knows it.
+in a way that is not physical.
 
 Dying leaves you somewhere with the living still visible. In it Thomas is warm and full of
-color, which he is not on the other side. Murderers do not stay: demons come up through the
-floor for Daniel. Karen, once he is gone, turns back into an ordinary woman and walks into a
-light. A light also opens for Thomas the moment he finishes something he has been carrying,
+color, which he is not on the other side. Demons come up through the floor for Daniel and drag
+him down. Karen, once he is gone, turns back into an ordinary woman and walks into a light. A light also opens for Thomas the moment he finishes something he has been carrying,
 and it can be refused.
 
 Thomas is cold. His hand burns with it when he takes hers, his fingers inside her are ice, and

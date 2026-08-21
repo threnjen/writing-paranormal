@@ -66,9 +66,8 @@ directory read of `canon/` and `drafts/`. 2026-08-20.
 
 > Agent restatement, not canon. Last written 2026-08-20. Correct anything wrong here.
 
-Four books, one rule set. In each, a woman moves into or already lives in an old building, and
-the building has a ghost in it. The ghost cannot leave the building and cannot be touched
-unless someone nearby comes. Her orgasm is what makes him solid, whether or not she meant it
+Four books, one rule set. The ghost cannot leave the building he is bound to, and cannot be
+touched unless someone nearby comes. Her orgasm is what makes him solid, whether or not she meant it
 for him, and solidity runs out and has to be renewed. In the dark he can appear to her either
 way; unfed he is see-through, pale, and lit from inside with a color, and once he is solid the
 glow stops. Nothing bad happens to him from going hungry except that he cannot be held. How he
