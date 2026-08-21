@@ -1,0 +1,12 @@
+- Lena moves into a new house on a year assignment. She rents a room from an old woman.
+- After unpacking, she brings herself to climax in the shower
+- That night, a colonial ghost visits her and appears corporeal
+- He explains that her orgasm earlier in the night has provided him with “Life Force” to maintain solid form
+- He brings her to orgasm to obtain further “Life Force”
+- The next day, Lena’s underwear have been stolen. She explores Boston but feels a magnetism to return to her room and the ghost.
+- The ghost comes to Lena again in the night and brings her to climax twice
+- In the morning, the stolen underwear are on the pillow next to her, and she wears them
+- A conversation with the house owner implies that the owner knows about the ghost, and has been with the ghost herself when she was young
+- Lena feels betrayed and questions her relationship with the ghost
+- She explores Boston again and vows to leave the boarding house
+- That night the ghost comes to her again, and they discuss their relationship. Lena decides to spend what time she has in Boston with him.

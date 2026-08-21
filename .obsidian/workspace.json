@@ -1,0 +1,238 @@
+{
+  "main": {
+    "id": "462bd410c551ac3b",
+    "type": "split",
+    "children": [
+      {
+        "id": "00c940dd08e0b123",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9a4842ef6f8c490b",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "An Uninvited Guest/e62e5176e61dc5d3addcef94705f1ee0.jpg"
+              },
+              "icon": "lucide-image",
+              "title": "e62e5176e61dc5d3addcef94705f1ee0"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f9af5426507f8bf4",
+    "type": "split",
+    "children": [
+      {
+        "id": "5a0ba59f08cf29b6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a59c2f203f0af0f9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "256128d0b9e14543",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b0fa171f2bdc7f13",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "337e7c7109a9e8be",
+    "type": "split",
+    "children": [
+      {
+        "id": "4c00ecbeaa46fec4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e11ac2459cb4f8e6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "An Uninvited Guest/e62e5176e61dc5d3addcef94705f1ee0.jpg",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "42144c89e1437890",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "An Uninvited Guest/e62e5176e61dc5d3addcef94705f1ee0.jpg",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "ed8108d5415a9813",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "711da81102ed2204",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "04132c04b37b9f84",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "An Uninvited Guest/e62e5176e61dc5d3addcef94705f1ee0.jpg",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "9a4842ef6f8c490b",
+  "lastOpenFiles": [
+    "An Uninvited Guest/ProjectNotes/index.xml",
+    "An Uninvited Guest/ProjectNotes/cff327b0d81d03f2499fd0a9dc26f138--velo-vintage-vintage-bicycles.jpg",
+    "An Uninvited Guest/ProjectNotes/Note-10.rtf",
+    "An Uninvited Guest/ProjectNotes/88b0e971090b4c97e22deb486e195810--paris-summer-world-war.jpg",
+    "An Uninvited Guest/ProjectNotes/81bf9f919881afd5d44fc4dedc579b9b--vintage-fashion-style-s-fashion.jpg",
+    "An Uninvited Guest/ProjectNotes/13135885_f520.jpg",
+    "An Uninvited Guest/ProjectNotes",
+    "An Uninvited Guest/23.jpg",
+    "An Uninvited Guest/10.jpg",
+    "An Uninvited Guest/9.pdf",
+    "An Uninvited Guest/8.pdf",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/40_synopsis.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/ProjectNotes/Note-10.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/ProjectNotes",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/24.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/25.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/19.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/22.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/22_notes.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/21.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/90.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/84.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/53.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/47.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/46.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/91.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/87.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/93.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/44.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/45.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/79.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/86.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/82.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/41.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/55.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/69.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/16_notes.md",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs",
+    "An Uninvited Guest/An Uninvited Guest - scrivener markdown",
+    "erotica ideas.docx",
+    "mixed up fairy tales.docx",
+    "An Uninvited Guest/e62e5176e61dc5d3addcef94705f1ee0.jpg",
+    "An Uninvited Guest/An Uninvited Guest - Snowflake notes 7-17.odt",
+    "An Uninvited Guest/An Uninvited Guest.scriv/Files/ProjectNotes/cff327b0d81d03f2499fd0a9dc26f138--velo-vintage-vintage-bicycles.jpg",
+    "An Uninvited Guest/An Uninvited Guest.scriv/Files/ProjectNotes/88b0e971090b4c97e22deb486e195810--paris-summer-world-war.jpg",
+    "An Uninvited Guest/An Uninvited Guest.scriv/Files/ProjectNotes/81bf9f919881afd5d44fc4dedc579b9b--vintage-fashion-style-s-fashion.jpg"
+  ]
+}
