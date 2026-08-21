@@ -223,10 +223,18 @@ def is_placeholder(markdown):
     return text in PLACEHOLDERS
 
 
+# Already Markdown. Never read, convert, overwrite, or delete these.
+ALREADY_MARKDOWN = {'.md', '.markdown', '.mdown', '.mkd'}
+
+
 def convert(src, dest):
     ext = os.path.splitext(src)[1].lower()
+    if ext in ALREADY_MARKDOWN:
+        raise SystemExit('ALREADY MARKDOWN: nothing to do, leaving untouched: ' + src)
     if ext not in CONVERTERS:
         raise SystemExit('unsupported extension: ' + ext)
+    if os.path.realpath(src) == os.path.realpath(dest):
+        raise SystemExit('source and destination are the same file: ' + src)
     if os.path.getsize(src) == 0:
         raise SystemExit('source is empty (0 bytes): ' + src)
     markdown = CONVERTERS[ext](src)

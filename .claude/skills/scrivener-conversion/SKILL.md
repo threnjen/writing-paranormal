@@ -28,6 +28,16 @@ find . -not -path './.git/*' -not -path './.obsidian/*' \
   \( -iname '*.txt' -o -iname '*.rtf' -o -iname '*.docx' -o -iname '*.odt' \) -print
 ```
 
+The pattern list is the allowlist, so `.md` files are never picked up. Do not
+widen it to "every text file" — a folder converted once is full of Markdown, and
+re-reading it wastes a pass at best and overwrites finished work at worst.
+`convert.py` refuses a `.md` source outright, without opening it, and refuses a
+run whose source and destination are the same path.
+
+Re-running on a folder already converted is safe: the surviving sources are the
+ones that failed the gate last time. Skip any source whose `.md` already exists
+unless the user asked for a re-convert.
+
 Old `.doc` is not supported by the script. Convert it with
 `textutil -convert docx` first, or report it as skipped.
 
