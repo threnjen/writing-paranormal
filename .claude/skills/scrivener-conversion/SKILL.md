@@ -17,7 +17,8 @@ spelling, or "clean up" prose. The author's words go through unchanged.
 2. `scripts/convert.py SOURCE DEST.md` for each file.
 3. `scripts/verify.py SOURCE DEST.md` — exit 0 means word-for-word identical.
 4. Delete the source **only** when step 3 passed, and only if the deletion rule
-   below allows it.
+   below allows it. The one exception is a template placeholder, deleted at
+   step 2 with nothing written.
 5. Report what converted, what did not, and why.
 
 ## Step 1: Find the files
@@ -59,11 +60,42 @@ ODT heading styles to `#`, bold to `**`, italics to `*`, list paragraphs to `-`,
 and tables to pipe rows. It escapes Markdown syntax characters in the source, so
 a scene break the author typed as `*****` stays `*****` on the page.
 
-Two failure modes exit non-zero and convert nothing:
+Three failure modes exit non-zero and convert nothing:
 
 - **0-byte file.** Report it as empty. There is nothing to convert.
 - **No extractable text.** An RTF holding only formatting produces no Markdown.
   Do not leave an empty `.md` behind.
+- **Template placeholder.** The message starts with `PLACEHOLDER:`. See below —
+  this is the one case where the source is deleted without being converted.
+
+### Template placeholders: delete, do not convert
+
+Scrivener drops boilerplate into documents the author never filled in, most
+often:
+
+> Feel free to delete this document if you don't need it.
+
+A document whose **entire** content is that line carries nothing. Delete the
+source and write no `.md`. `convert.py` detects this and exits with a
+`PLACEHOLDER:` message, so the driver can act on it:
+
+```bash
+out=$(python3 scripts/convert.py "$src" "$md" 2>&1)
+case "$out" in
+  PLACEHOLDER:*) rm -- "$src"; echo "PLACEHOLDER deleted: $src" ;;
+  "")            echo "converted: $md" ;;
+  *)             echo "SKIPPED: $out" ;;
+esac
+```
+
+The match requires the placeholder to be the whole document, after stripping
+Markdown and normalizing apostrophes and whitespace. A real note that quotes the
+line in passing converts normally. Add new boilerplate strings to `PLACEHOLDERS`
+in `scripts/convert.py` as you meet them.
+
+These deletions bypass the verify gate by design, since there is no `.md` to
+verify against. Always report them in a separate line item — the user should see
+which files vanished with no Markdown to show for them.
 
 ### Name collisions
 
@@ -124,6 +156,7 @@ Also never delete:
 Give the user a table of source to new file. Then list separately, with reasons:
 
 - Files skipped, and why (empty, no text, unsupported format, housekeeping).
+- Template placeholders deleted without conversion.
 - Name collisions and how they were resolved.
 - Sources deleted, and sources kept.
 - Fidelity limits. RTF goes through `textutil -convert txt`, which drops bold

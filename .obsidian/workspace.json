@@ -11,12 +11,14 @@
             "id": "9a4842ef6f8c490b",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "An Uninvited Guest/e62e5176e61dc5d3addcef94705f1ee0.jpg"
+                "file": "An Uninvited Guest/An Uninvited Guest - Snowflake.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "e62e5176e61dc5d3addcef94705f1ee0"
+              "icon": "lucide-file",
+              "title": "An Uninvited Guest - Snowflake"
             }
           }
         ]
@@ -97,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "An Uninvited Guest/e62e5176e61dc5d3addcef94705f1ee0.jpg",
+                "file": "An Uninvited Guest/An Uninvited Guest - Snowflake.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "An Uninvited Guest/e62e5176e61dc5d3addcef94705f1ee0.jpg",
+                "file": "An Uninvited Guest/An Uninvited Guest - Snowflake.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -159,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "An Uninvited Guest/e62e5176e61dc5d3addcef94705f1ee0.jpg",
+                "file": "An Uninvited Guest/An Uninvited Guest - Snowflake.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,17 +190,26 @@
   },
   "active": "9a4842ef6f8c490b",
   "lastOpenFiles": [
+    "An Uninvited Guest/inspo_photos/e62e5176e61dc5d3addcef94705f1ee0.jpg",
+    "An Uninvited Guest/inspo_photos/cff327b0d81d03f2499fd0a9dc26f138--velo-vintage-vintage-bicycles.jpg",
+    "An Uninvited Guest/inspo_photos/88b0e971090b4c97e22deb486e195810--paris-summer-world-war.jpg",
+    "An Uninvited Guest/inspo_photos/81bf9f919881afd5d44fc4dedc579b9b--vintage-fashion-style-s-fashion.jpg",
+    "An Uninvited Guest/inspo_photos/13135885_f520.jpg",
+    "An Uninvited Guest/inspo_photos",
+    "An Uninvited Guest/An Uninvited Guest - Snowflake notes 7-17 (docx).md",
+    "An Uninvited Guest/An Uninvited Guest - Snowflake notes 7-17 (odt).md",
+    "An Uninvited Guest/An Uninvited Guest - Snowflake.md",
+    "An Uninvited Guest/23.jpg",
+    "An Uninvited Guest/10.jpg",
+    "An Uninvited Guest/9.pdf",
+    "An Uninvited Guest/8.pdf",
+    "An Uninvited Guest/e62e5176e61dc5d3addcef94705f1ee0.jpg",
     "An Uninvited Guest/ProjectNotes/index.xml",
     "An Uninvited Guest/ProjectNotes/cff327b0d81d03f2499fd0a9dc26f138--velo-vintage-vintage-bicycles.jpg",
     "An Uninvited Guest/ProjectNotes/Note-10.rtf",
     "An Uninvited Guest/ProjectNotes/88b0e971090b4c97e22deb486e195810--paris-summer-world-war.jpg",
     "An Uninvited Guest/ProjectNotes/81bf9f919881afd5d44fc4dedc579b9b--vintage-fashion-style-s-fashion.jpg",
-    "An Uninvited Guest/ProjectNotes/13135885_f520.jpg",
     "An Uninvited Guest/ProjectNotes",
-    "An Uninvited Guest/23.jpg",
-    "An Uninvited Guest/10.jpg",
-    "An Uninvited Guest/9.pdf",
-    "An Uninvited Guest/8.pdf",
     "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/40_synopsis.md",
     "An Uninvited Guest/An Uninvited Guest - scrivener markdown/ProjectNotes/Note-10.md",
     "An Uninvited Guest/An Uninvited Guest - scrivener markdown/ProjectNotes",
@@ -222,17 +233,8 @@
     "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/86.md",
     "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/82.md",
     "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/41.md",
-    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/55.md",
-    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/69.md",
-    "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs/16_notes.md",
     "An Uninvited Guest/An Uninvited Guest - scrivener markdown/Docs",
     "An Uninvited Guest/An Uninvited Guest - scrivener markdown",
-    "erotica ideas.docx",
-    "mixed up fairy tales.docx",
-    "An Uninvited Guest/e62e5176e61dc5d3addcef94705f1ee0.jpg",
-    "An Uninvited Guest/An Uninvited Guest - Snowflake notes 7-17.odt",
-    "An Uninvited Guest/An Uninvited Guest.scriv/Files/ProjectNotes/cff327b0d81d03f2499fd0a9dc26f138--velo-vintage-vintage-bicycles.jpg",
-    "An Uninvited Guest/An Uninvited Guest.scriv/Files/ProjectNotes/88b0e971090b4c97e22deb486e195810--paris-summer-world-war.jpg",
-    "An Uninvited Guest/An Uninvited Guest.scriv/Files/ProjectNotes/81bf9f919881afd5d44fc4dedc579b9b--vintage-fashion-style-s-fashion.jpg"
+    "erotica ideas.docx"
   ]
 }

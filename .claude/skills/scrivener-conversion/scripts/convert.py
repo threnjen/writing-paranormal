@@ -208,6 +208,20 @@ def conv_lines(text):
 
 CONVERTERS = {'.docx': conv_docx, '.odt': conv_odt, '.rtf': conv_rtf, '.txt': conv_txt}
 
+# Boilerplate a template inserts into documents the author never filled in.
+# Matched only when it is the document's entire content, so a real note that
+# happens to quote the line is never mistaken for an empty placeholder.
+PLACEHOLDERS = {
+    'feel free to delete this document if you dont need it.',
+}
+
+
+def is_placeholder(markdown):
+    text = re.sub(r'[*#\\`_\[\]]', '', markdown)
+    text = text.replace('\u2019', "'").replace("'", '')
+    text = ' '.join(text.split()).lower()
+    return text in PLACEHOLDERS
+
 
 def convert(src, dest):
     ext = os.path.splitext(src)[1].lower()
@@ -218,6 +232,8 @@ def convert(src, dest):
     markdown = CONVERTERS[ext](src)
     if not markdown.strip():
         raise SystemExit('source has no extractable text: ' + src)
+    if is_placeholder(markdown):
+        raise SystemExit('PLACEHOLDER: unfilled template boilerplate, delete without converting: ' + src)
     os.makedirs(os.path.dirname(dest) or '.', exist_ok=True)
     with open(dest, 'w') as handle:
         handle.write(markdown)
